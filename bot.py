@@ -3,7 +3,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, CommandHandler, filters, ContextTypes
 import yt_dlp
 
-TOKEN = "8704620135:AAHnWDHuKCxQKhxDr9clw91EgfJsAEpwCAI"
+TOKEN = os.environ.get("TOKEN", "8704620135:AAHnWDHuKCxQKhxDr9clw91EgfJsAEpwCAI")
 DOWNLOAD_DIR = "downloads"
 os.makedirs(DOWNLOAD_DIR, exist_ok=True)
 
